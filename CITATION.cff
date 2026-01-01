@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Farquhar"
+    given-names: "Hayden"
+    orcid: "https://orcid.org/0009-0002-6226-440X"
+title: "Age Dominates Machine Learning Survival Prediction in Haematological Malignancies"
+version: 1.0.0
+date-released: 2026-01-01
+url: "https://github.com/hayden-farquhar/age-dominates-ml-haematology"
+repository-code: "https://github.com/hayden-farquhar/age-dominates-ml-haematology"
+license: MIT
+type: software
+keywords:
+  - machine learning
+  - survival analysis
+  - haematological malignancy
+  - Cox regression
+  - Random Survival Forest
+  - algorithmic fairness
+  - SEER
+abstract: >-
+  Analysis code demonstrating that age dominates machine learning
+  survival prediction in haematological malignancies. In a systematic
+  analysis of 192,825 patients across six blood cancers, age accounted
+  for 75-97% of predictive signal (mean 89.5%), with ML offering no
+  clinically meaningful advantage over Cox regression (mean difference:
+  0.29 percentage points). Code includes model training, bootstrap
+  validation, hyperparameter tuning sensitivity analysis, and
+  comprehensive fairness evaluation.
