@@ -125,7 +125,9 @@ def train_xgboost(
     **kwargs
 ) -> Tuple[Any, Dict]:
     """
-    Train XGBoost Survival model (AFT).
+    Train Gradient Boosting Survival Analysis (Cox-based).
+    
+    Note: Uses scikit-survival implementation which optimizes Cox Partial Likelihood.
     
     Parameters
     ----------
@@ -144,13 +146,12 @@ def train_xgboost(
         
     Returns
     -------
-    Tuple[XGBSurvival, Dict]
+    Tuple[GradientBoostingSurvivalAnalysis, Dict]
         Fitted model and training info
     """
-    from xgboost import XGBRegressor
     from sksurv.ensemble import GradientBoostingSurvivalAnalysis
     
-    # Use scikit-survival's gradient boosting for compatibility
+    # Use scikit-survival's gradient boosting (Cox-based)
     xgb = GradientBoostingSurvivalAnalysis(
         n_estimators=n_estimators,
         max_depth=max_depth,
@@ -161,7 +162,7 @@ def train_xgboost(
     xgb.fit(X_train, y_train)
     
     info = {
-        'model_type': 'XGBoost (Gradient Boosting)',
+        'model_type': 'Gradient Boosting Survival Analysis (Cox)',
         'n_estimators': n_estimators,
         'max_depth': max_depth,
         'learning_rate': learning_rate,
