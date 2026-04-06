@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![DOI](TBA](https://doi.org/10.5281/zenodo.18277212)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18277212-blue)](https://doi.org/10.5281/zenodo.18277212)
 
 ## Overview
 
@@ -78,7 +78,7 @@ This repository contains the analysis code for the study **"Age Dominates Machin
 ### Option 1: Conda (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/[username]/age-dominates-ml-haematology.git
+git clone https://github.com/hayden-farquhar/age-dominates-ml-haematology.git
 cd age-dominates-ml-haematology
 
 # Create conda environment
@@ -92,7 +92,7 @@ jupyter notebook
 ### Option 2: pip
 ```bash
 # Clone the repository
-git clone https://github.com/[username]/age-dominates-ml-haematology.git
+git clone https://github.com/hayden-farquhar/age-dominates-ml-haematology.git
 cd age-dominates-ml-haematology
 
 # Create virtual environment
@@ -108,7 +108,7 @@ jupyter notebook
 
 ### Option 3: Google Colab
 Open the notebook directly in Google Colab:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[username]/age-dominates-ml-haematology/blob/main/notebooks/complete_analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hayden-farquhar/age-dominates-ml-haematology/blob/main/notebooks/complete_analysis.ipynb)
 
 ## Data Access
 
@@ -221,9 +221,9 @@ If you use this code or data in your research, please cite:
          Malignancies: A Multi-Disease Analysis of 192,825 Patients Demonstrates 
          Cox Regression Sufficiency},
   author={Farquhar, Hayden},
-  journal={[Journal Name]},
-  year={2025},
-  doi={10.xxxx/xxxxx}
+  year={2026},
+  doi={10.5281/zenodo.18277212},
+  note={Preprint. Manuscript under consideration at a peer-reviewed journal}
 }
 ```
 
